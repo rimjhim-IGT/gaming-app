@@ -1,0 +1,18 @@
+
+/* Import Google Fonts (via NPM packages) */
+@import "@fontsource/poppins";
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/700.css";
+@import "@fontsource/montserrat";
+@import "@fontsource/montserrat/600.css";
+
+/* Import custom Adlery Pro font */
+
+
+
+@font-face {
+  font-family: 'Adlery Pro';
+  src: url('/fonts/AdleryProSwash-D7OW.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
